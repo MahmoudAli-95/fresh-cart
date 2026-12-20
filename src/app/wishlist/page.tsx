@@ -1,3 +1,5 @@
+export const instant = false;
+
 import React from "react";
 import Link from "next/link";
 import { ArrowLeft, Heart, LogIn } from "lucide-react";

@@ -8,6 +8,8 @@ import TopBar from "@/components/layout/TopBar/TopBar";
 import { Toaster } from "@/components/ui/toast";
 import Providers from "@/components/shared/Providers";
 
+export const instant = false;
+
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 const geistSans = Geist({
