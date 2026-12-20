@@ -3,7 +3,10 @@ import { decode } from "next-auth/jwt";
 import { cookies } from "next/headers";
 
 export async function getUserJWT() {
-  const decodedToken = (await cookies()).get("next-auth.session-token")?.value;
+  const storedCookies = await cookies();
+  const decodedToken =
+    storedCookies.get("next-auth.session-token")?.value ||
+    storedCookies.get("__Secure-next-auth.session-token")?.value;
 
   const token = await decode({
     token: decodedToken,

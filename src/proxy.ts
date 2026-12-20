@@ -5,6 +5,7 @@ const protectedRouts = ["/cart", "/profile", "/checkout", "/allorders"];
 const authRouts = ["/login", "/register"];
 
 export default async function proxy(request: NextRequest) {
+  console.log(request);
   const { pathname } = request.nextUrl;
   const token = await getToken({
     req: request,
